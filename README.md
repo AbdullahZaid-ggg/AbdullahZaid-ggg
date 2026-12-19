@@ -116,19 +116,22 @@ I'm a **Software Engineering student at the Technion**. My main strengths are **
 
 ![C](https://img.shields.io/badge/C-151c27?style=flat-square&logo=c&logoColor=58a6ff)
 ![C++](https://img.shields.io/badge/C%2B%2B-151c27?style=flat-square&logo=cplusplus&logoColor=58a6ff)
-![C#](https://img.shields.io/badge/C%23-151c27?style=flat-square&logo=csharp&logoColor=3fb950)
-![Python](https://img.shields.io/badge/Python-151c27?style=flat-square&logo=python&logoColor=e8b86d)
+![TypeScript](https://img.shields.io/badge/TypeScript-151c27?style=flat-square&logo=typescript&logoColor=58a6ff)
 ![JavaScript](https://img.shields.io/badge/JavaScript-151c27?style=flat-square&logo=javascript&logoColor=e8b86d)
+![Python](https://img.shields.io/badge/Python-151c27?style=flat-square&logo=python&logoColor=e8b86d)
+![C#](https://img.shields.io/badge/C%23-151c27?style=flat-square&logo=csharp&logoColor=3fb950)
 ![Kotlin](https://img.shields.io/badge/Kotlin-151c27?style=flat-square&logo=kotlin&logoColor=a5b4fc)
 
-#### Frontend
+#### Frontend & Full-Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-151c27?style=flat-square&logo=html5&logoColor=f0883e)
-![CSS3](https://img.shields.io/badge/CSS3-151c27?style=flat-square&logo=css3&logoColor=58a6ff)
 ![React](https://img.shields.io/badge/React-151c27?style=flat-square&logo=react&logoColor=58a6ff)
 ![Next.js](https://img.shields.io/badge/Next.js-151c27?style=flat-square&logo=nextdotjs&logoColor=f0f4f8)
+![Three.js](https://img.shields.io/badge/Three.js-151c27?style=flat-square&logo=threedotjs&logoColor=f0f4f8)
 ![Vite](https://img.shields.io/badge/Vite-151c27?style=flat-square&logo=vite&logoColor=e8b86d)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-151c27?style=flat-square&logo=tailwind-css&logoColor=58a6ff)
+![Express](https://img.shields.io/badge/Express-151c27?style=flat-square&logo=express&logoColor=f0f4f8)
+![HTML5](https://img.shields.io/badge/HTML5-151c27?style=flat-square&logo=html5&logoColor=f0883e)
+![CSS3](https://img.shields.io/badge/CSS3-151c27?style=flat-square&logo=css3&logoColor=58a6ff)
 
 #### Embedded & Systems
 
@@ -173,48 +176,107 @@ I'm a **Software Engineering student at the Technion**. My main strengths are **
 
 ---
 
-## Featured Projects
+## Projects — Sorted by Complexity & Identity
+
+> Ranked from **highest technical difficulty & core identity** (algorithms, systems, embedded hardware) to **full-stack apps & utilities**.
+
+---
+
+### 1. Flagship Engineering & Algorithms
 
 <div align="center">
 
-<a href="https://github.com/AbdullahZaid-ggg/abdalla-preTech-graduate">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=abdalla-preTech-graduate&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Z-Fahm Quiz App" />
+<a href="https://github.com/AbdullahZaid-ggg/Rubiks_solverGGG">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Rubiks_solverGGG&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Rubiks_solverGGG" />
 </a>
-<a href="https://github.com/AbdullahZaid-ggg/MicroChat-ESP32">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=MicroChat-ESP32&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="MicroChat ESP32" />
+<a href="https://github.com/AbdullahZaid-ggg/infi1m-exam-prep">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=infi1m-exam-prep&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="infi1m-exam-prep" />
 </a>
-<a href="https://github.com/AbdullahZaid-ggg/Z-LIB">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z-LIB&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Z-LIB" />
-</a>
-<a href="https://github.com/AbdullahZaid-ggg/Z_School_System">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z_School_System&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Z-School System" />
-</a>
-<a href="https://github.com/AbdullahZaid-ggg/-Interactive-Terminal-Snake-Game-ESP32-C-">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=-Interactive-Terminal-Snake-Game-ESP32-C-&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Hardware Snake Game ESP32" />
+<a href="https://github.com/AbdullahZaid-ggg/portfolio_abdalla_zaid">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=portfolio_abdalla_zaid&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Portfolio" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/MasarEndProgram2526">
   <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=MasarEndProgram2526&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Tatawo3 65x" />
 </a>
+
+</div>
+
+| # | Project | Complexity | What It Is | Stack |
+|:-:|:--------|:----------:|:-----------|:------|
+| 1 | [**Rubiks_solverGGG**](https://github.com/AbdullahZaid-ggg/Rubiks_solverGGG) | ⭐⭐⭐⭐⭐ | **Flagship** — 3D Rubik's Cube state-space visualizer & speedcubing suite: Kociemba two-phase solver, bidirectional BFS in Web Workers, React Flow graph, Bluetooth smart cube & Stackmat audio, CFOP Academy & Gemini AI Coach | `TypeScript` `React 19` `Three.js` `Web Workers` `Web Bluetooth` |
+| 2 | [**infi1m-exam-prep**](https://github.com/AbdullahZaid-ggg/infi1m-exam-prep) | ⭐⭐⭐⭐⭐ | Full-stack Technion Calculus (Infi 1M) AI exam prep platform with PDF parsing, YouTube transcript extraction, Google Drive sync & KaTeX math rendering | `TypeScript` `React 19` `Express` `KaTeX` `Google APIs` |
+| 3 | [**portfolio_abdalla_zaid**](https://github.com/AbdullahZaid-ggg/portfolio_abdalla_zaid) | ⭐⭐⭐⭐ | Personal developer portfolio ([live site](https://portfolio-abdalla-zaid.vercel.app)) showcasing systems, embedded & web engineering | `TypeScript` `React` `Vercel` |
+| 4 | [**MasarEndProgram2526**](https://github.com/AbdullahZaid-ggg/MasarEndProgram2526) | ⭐⭐⭐⭐ | **Tatawo3 65x** — Production civic/volunteering platform ([live site](https://masar-end-program2526.vercel.app)) shipped for the Masar PreTech graduation | `JavaScript` `React` `Vercel` |
+| 5 | [**Z-Fahm**](https://github.com/AbdullahZaid-ggg/Z-Fahm) | ⭐⭐⭐ | Interactive quiz & learning web app ([live site](https://abdullahzaid-ggg.github.io/Z-Fahm/)) built during Masar PreTech | `JavaScript` `HTML/CSS` `GitHub Pages` |
+
+---
+
+### 2. Systems Programming & Low-Level C / C++
+
+<div align="center">
+
+<a href="https://github.com/AbdullahZaid-ggg/ABD_Z_Systems">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=ABD_Z_Systems&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="ABD_Z_Systems" />
+</a>
+<a href="https://github.com/AbdullahZaid-ggg/ABD_Z_Shell">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=ABD_Z_Shell&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="ABD_Z_Shell" />
+</a>
 <a href="https://github.com/AbdullahZaid-ggg/Z_Tasks_Manager_CLI">
   <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z_Tasks_Manager_CLI&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Z-Task Manager CLI" />
 </a>
-<a href="https://github.com/AbdullahZaid-ggg/TeachingHowToSolveRubikCube">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=TeachingHowToSolveRubikCube&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Rubik's Cube Tutorial" />
+<a href="https://github.com/AbdullahZaid-ggg/Z-LIB">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z-LIB&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Z-LIB" />
 </a>
-<a href="https://github.com/AbdullahZaid-ggg/udrusMni7">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=udrusMni7&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="UdruS Mni7" />
+
+</div>
+
+| # | Project | Complexity | What It Is | Stack |
+|:-:|:--------|:----------:|:-----------|:------|
+| 1 | [**ABD_Z_Systems**](https://github.com/AbdullahZaid-ggg/ABD_Z_Systems) | ⭐⭐⭐⭐⭐ | Umbrella monorepo uniting 5 core systems: Task Manager CLI, Z-LIB, School System, Clock/Timer & Shell | `C++` `C` `Systems` |
+| 2 | [**ABD_Z_Shell**](https://github.com/AbdullahZaid-ggg/ABD_Z_Shell) | ⭐⭐⭐⭐ | Custom command-line shell built from scratch in C++ | `C++` `POSIX` `CLI` |
+| 3 | [**Z_Tasks_Manager_CLI**](https://github.com/AbdullahZaid-ggg/Z_Tasks_Manager_CLI) | ⭐⭐⭐⭐ | Low-level terminal task manager written in pure C | `C` `CLI` |
+| 4 | [**Z-LIB**](https://github.com/AbdullahZaid-ggg/Z-LIB) | ⭐⭐⭐ | Library management system with structured C++ architecture | `C++` `OOP` |
+| 5 | [**Z_School_System**](https://github.com/AbdullahZaid-ggg/Z_School_System) | ⭐⭐⭐ | School administration & student records system in C++ | `C++` `OOP` |
+| 6 | [**Z_Clock_Timer_System**](https://github.com/AbdullahZaid-ggg/Z_Clock_Timer_System) | ⭐⭐⭐ | Terminal clock & timer system in C++ | `C++` `CLI` |
+
+---
+
+### 3. Embedded Hardware & ESP32 IoT
+
+<div align="center">
+
+<a href="https://github.com/AbdullahZaid-ggg/small_computer_abdalla_zaid">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=small_computer_abdalla_zaid&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="ESP32 Mini Terminal OS" />
+</a>
+<a href="https://github.com/AbdullahZaid-ggg/MicroChat-ESP32">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=MicroChat-ESP32&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="MicroChat ESP32" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/My-School-Graduation-Project">
   <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=My-School-Graduation-Project&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Graduation Robot Car ESP32" />
 </a>
-<a href="https://github.com/AbdullahZaid-ggg/small_computer_abdalla_zaid">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=small_computer_abdalla_zaid&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="ESP32 Mini Terminal OS" />
-</a>
-<a href="https://github.com/AbdullahZaid-ggg/Abdullah-Z-Timer">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Abdullah-Z-Timer&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Z-Timer Pro" />
+<a href="https://github.com/AbdullahZaid-ggg/-Interactive-Terminal-Snake-Game-ESP32-C-">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=-Interactive-Terminal-Snake-Game-ESP32-C-&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Hardware Snake Game ESP32" />
 </a>
 
 </div>
+
+| # | Project | Complexity | What It Is | Stack |
+|:-:|:--------|:----------:|:-----------|:------|
+| 1 | [**small_computer_abdalla_zaid**](https://github.com/AbdullahZaid-ggg/small_computer_abdalla_zaid) | ⭐⭐⭐⭐⭐ | Mini terminal OS / embedded computer running on ESP32 | `C++` `ESP32` `PlatformIO` |
+| 2 | [**MicroChat-ESP32**](https://github.com/AbdullahZaid-ggg/MicroChat-ESP32) | ⭐⭐⭐⭐ | Lightweight embedded messaging system on ESP32 | `C` `ESP32` `PlatformIO` |
+| 3 | [**My-School-Graduation-Project**](https://github.com/AbdullahZaid-ggg/My-School-Graduation-Project) | ⭐⭐⭐⭐ | Wi-Fi robot car with DHT11 sensors, I2C LCD, PCF8574 I/O expander & motor control | `C++` `Arduino` `ESP32` |
+| 4 | [**Interactive-Terminal-Snake-Game-ESP32**](https://github.com/AbdullahZaid-ggg/-Interactive-Terminal-Snake-Game-ESP32-C-) | ⭐⭐⭐ | Hardware terminal Snake game running on ESP32 | `C++` `ESP32` |
+
+---
+
+### 4. Browser Extensions, Study Tools & Foundations
+
+| # | Project | Complexity | What It Is | Stack |
+|:-:|:--------|:----------:|:-----------|:------|
+| 1 | [**linkedin-ai-tracker**](https://github.com/AbdullahZaid-ggg/linkedin-ai-tracker) | ⭐⭐⭐ | Browser extension for tracking & analyzing LinkedIn AI/job activity | `JavaScript` `Chrome Extension` |
+| 2 | [**udrusMni7**](https://github.com/AbdullahZaid-ggg/udrusMni7) | ⭐⭐⭐ | Study & academic productivity web application | `JavaScript` `Web` |
+| 3 | [**TeachingHowToSolveRubikCube**](https://github.com/AbdullahZaid-ggg/TeachingHowToSolveRubikCube) | ⭐⭐ | Interactive beginner's guide to solving the Rubik's Cube | `JavaScript` `HTML/CSS` |
+| 4 | [**Abdullah-Z-Timer**](https://github.com/AbdullahZaid-ggg/Abdullah-Z-Timer) | ⭐⭐ | **Z-Timer Pro** — Clean Pomodoro focus timer | `HTML` `CSS` `JavaScript` |
 
 ---
 
