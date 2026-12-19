@@ -189,9 +189,6 @@ I'm a **Software Engineering student at the Technion**. My main strengths are **
 <a href="https://github.com/AbdullahZaid-ggg/Rubiks_solverGGG">
   <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Rubiks_solverGGG&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Rubiks_solverGGG" />
 </a>
-<a href="https://github.com/AbdullahZaid-ggg/infi1m-exam-prep">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=infi1m-exam-prep&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="infi1m-exam-prep" />
-</a>
 <a href="https://github.com/AbdullahZaid-ggg/portfolio_abdalla_zaid">
   <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=portfolio_abdalla_zaid&bg_color=0d1117&title_color=e8b86d&icon_color=58a6ff&text_color=9ba7b8&border_color=21262d&border_radius=12" alt="Portfolio" />
 </a>
@@ -204,10 +201,9 @@ I'm a **Software Engineering student at the Technion**. My main strengths are **
 | # | Project | Complexity | What It Is | Stack |
 |:-:|:--------|:----------:|:-----------|:------|
 | 1 | [**Rubiks_solverGGG**](https://github.com/AbdullahZaid-ggg/Rubiks_solverGGG) | ⭐⭐⭐⭐⭐ | **Flagship** — 3D Rubik's Cube state-space visualizer & speedcubing suite: Kociemba two-phase solver, bidirectional BFS in Web Workers, React Flow graph, Bluetooth smart cube & Stackmat audio, CFOP Academy & Gemini AI Coach | `TypeScript` `React 19` `Three.js` `Web Workers` `Web Bluetooth` |
-| 2 | [**infi1m-exam-prep**](https://github.com/AbdullahZaid-ggg/infi1m-exam-prep) | ⭐⭐⭐⭐⭐ | Full-stack Technion Calculus (Infi 1M) AI exam prep platform with PDF parsing, YouTube transcript extraction, Google Drive sync & KaTeX math rendering | `TypeScript` `React 19` `Express` `KaTeX` `Google APIs` |
-| 3 | [**portfolio_abdalla_zaid**](https://github.com/AbdullahZaid-ggg/portfolio_abdalla_zaid) | ⭐⭐⭐⭐ | Personal developer portfolio ([live site](https://portfolio-abdalla-zaid.vercel.app)) showcasing systems, embedded & web engineering | `TypeScript` `React` `Vercel` |
-| 4 | [**MasarEndProgram2526**](https://github.com/AbdullahZaid-ggg/MasarEndProgram2526) | ⭐⭐⭐⭐ | **Tatawo3 65x** — Production civic/volunteering platform ([live site](https://masar-end-program2526.vercel.app)) shipped for the Masar PreTech graduation | `JavaScript` `React` `Vercel` |
-| 5 | [**Z-Fahm**](https://github.com/AbdullahZaid-ggg/Z-Fahm) | ⭐⭐⭐ | Interactive quiz & learning web app ([live site](https://abdullahzaid-ggg.github.io/Z-Fahm/)) built during Masar PreTech | `JavaScript` `HTML/CSS` `GitHub Pages` |
+| 2 | [**portfolio_abdalla_zaid**](https://github.com/AbdullahZaid-ggg/portfolio_abdalla_zaid) | ⭐⭐⭐⭐ | Personal developer portfolio ([live site](https://portfolio-abdalla-zaid.vercel.app)) showcasing systems, embedded & web engineering | `TypeScript` `React` `Vercel` |
+| 3 | [**MasarEndProgram2526**](https://github.com/AbdullahZaid-ggg/MasarEndProgram2526) | ⭐⭐⭐⭐ | **Tatawo3 65x** — Production civic/volunteering platform ([live site](https://masar-end-program2526.vercel.app)) shipped for the Masar PreTech graduation | `JavaScript` `React` `Vercel` |
+| 4 | [**Z-Fahm**](https://github.com/AbdullahZaid-ggg/Z-Fahm) | ⭐⭐⭐ | Interactive quiz & learning web app ([live site](https://abdullahzaid-ggg.github.io/Z-Fahm/)) built during Masar PreTech | `JavaScript` `HTML/CSS` `GitHub Pages` |
 
 ---
 
