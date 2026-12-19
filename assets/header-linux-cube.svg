@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="60%" stop-color="#0e1625"/>
+      <stop offset="100%" stop-color="#0b1320"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="1" y="1" width="958" height="218" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="218" rx="14" fill="url(#grid)"/>
+
+  <!-- Top Terminal Chrome -->
+  <path d="M 1 15 Q 1 1 15 1 L 945 1 Q 959 1 959 15 L 959 34 L 1 34 Z" fill="#0f172a" opacity="0.9"/>
+  <line x1="1" y1="34" x2="959" y2="34" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="22" cy="18" r="5" fill="#f87171" opacity="0.85"/>
+  <circle cx="38" cy="18" r="5" fill="#fbbf24" opacity="0.85"/>
+  <circle cx="54" cy="18" r="5" fill="#34d399" opacity="0.85"/>
+  <text x="74" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">abdallah@arch-linux: ~/technion — zsh</text>
+
+  <!-- Subtle Rubik's 6-color precision strip in top-right chrome -->
+  <g transform="translate(866, 13)">
+    <rect x="0" y="0" width="9" height="9" rx="2" fill="#e2e8f0"/>
+    <rect x="13" y="0" width="9" height="9" rx="2" fill="#38bdf8"/>
+    <rect x="26" y="0" width="9" height="9" rx="2" fill="#34d399"/>
+    <rect x="39" y="0" width="9" height="9" rx="2" fill="#facc15"/>
+    <rect x="52" y="0" width="9" height="9" rx="2" fill="#fb923c"/>
+    <rect x="65" y="0" width="9" height="9" rx="2" fill="#f87171"/>
+  </g>
+
+  <!-- Left: Terminal Identity -->
+  <text x="36" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#34d399">❯</text>
+  <text x="52" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">whoami &amp;&amp; uname -srm</text>
+
+  <text x="36" y="114" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="700" fill="#f1f5f9" letter-spacing="-0.5">Abdallah Zaid</text>
+  <rect x="36" y="126" width="180" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <text x="36" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#cbd5e1">Software Engineering @ Technion  ·  Linux &amp; Systems  ·  WCA Speedcuber</text>
+  <text x="36" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b">C / C++ · Python · React · ESP32 · Arch / Debian · ~10s 3×3 Avg (2022ZEED01)</text>
+
+  <!-- Right: Geometric Isometric 3x3 Rubik's Cube Emblem -->
+  <g transform="translate(805, 128)" opacity="0.95">
+    <!-- Glow -->
+    <circle cx="0" cy="0" r="68" fill="#38bdf8" opacity="0.06"/>
+    <!-- Cube Base Hexagon -->
+    <polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30" fill="#0b1120" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Top Face (U - Cool White / Ice) -->
+    <g stroke="#0b1120" stroke-width="1.8" stroke-linejoin="round">
+      <polygon points="0,-56 16,-47 0,-38 -16,-47" fill="#e2e8f0"/>
+      <polygon points="17,-46 33,-37 17,-28 1,-37" fill="#cbd5e1"/>
+      <polygon points="34,-36 50,-27 34,-18 18,-27" fill="#e2e8f0"/>
+      <polygon points="-17,-46 -1,-37 -17,-28 -33,-37" fill="#e2e8f0"/>
+      <polygon points="0,-36 16,-27 0,-18 -16,-27" fill="#38bdf8"/>
+      <polygon points="17,-26 33,-17 17,-8 1,-17" fill="#e2e8f0"/>
+      <polygon points="-34,-36 -18,-27 -34,-18 -50,-27" fill="#cbd5e1"/>
+      <polygon points="-17,-26 -1,-17 -17,-8 -33,-17" fill="#e2e8f0"/>
+      <polygon points="0,-16 16,-7 0,2 -16,-7" fill="#cbd5e1"/>
+    </g>
+
+    <!-- Left Face (F - Terminal Emerald) -->
+    <g stroke="#0b1120" stroke-width="1.8" stroke-linejoin="round">
+      <polygon points="-50,-25 -34,-16 -34,2 -50,-7" fill="#34d399"/>
+      <polygon points="-33,-15 -17,-6 -17,12 -33,3" fill="#10b981"/>
+      <polygon points="-16,-5 -1,4 -1,22 -16,13" fill="#34d399"/>
+      <polygon points="-50,-5 -34,4 -34,22 -50,13" fill="#10b981"/>
+      <polygon points="-33,5 -17,14 -17,32 -33,23" fill="#34d399"/>
+      <polygon points="-16,15 -1,24 -1,42 -16,33" fill="#059669"/>
+      <polygon points="-50,15 -34,24 -34,42 -50,33" fill="#34d399"/>
+      <polygon points="-33,25 -17,34 -17,52 -33,43" fill="#10b981"/>
+      <polygon points="-16,35 -1,44 -1,58 -16,49" fill="#34d399"/>
+    </g>
+
+    <!-- Right Face (R - Arch Cyan / Blue) -->
+    <g stroke="#0b1120" stroke-width="1.8" stroke-linejoin="round">
+      <polygon points="1,4 16,-5 16,13 1,22" fill="#38bdf8"/>
+      <polygon points="17,-6 33,-15 33,3 17,12" fill="#0ea5e9"/>
+      <polygon points="34,-16 50,-25 50,-7 34,2" fill="#38bdf8"/>
+      <polygon points="1,24 16,15 16,33 1,42" fill="#0ea5e9"/>
+      <polygon points="17,14 33,5 33,23 17,32" fill="#38bdf8"/>
+      <polygon points="34,4 50,-5 50,13 34,22" fill="#0284c7"/>
+      <polygon points="1,44 16,35 16,49 1,58" fill="#38bdf8"/>
+      <polygon points="17,34 33,25 33,43 17,52" fill="#0ea5e9"/>
+      <polygon points="34,24 50,15 50,33 34,42" fill="#38bdf8"/>
+    </g>
+  </g>
+</svg>

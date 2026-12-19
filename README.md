@@ -1,33 +1,34 @@
 <div align="center">
 
-# 👋 Hello, I'm Abdallah Zaid
+<img src="./assets/header-linux-cube.svg" alt="Abdallah Zaid — Linux, Systems & Speedcubing" width="100%" />
 
-### Software Engineering Student @ Technion
+<br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=480&lines=Software+Engineering+Student;Tech+Enthusiast;Embedded+%26+IoT+Explorer;Linux+Enthusiast;Speedcubing+Competitor+(WCA)" alt="Typing SVG" />
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=540&lines=Software+Engineering+Student+%40+Technion;Linux+%26+Systems+Enthusiast;Embedded+%26+IoT+Explorer+(ESP32);Speedcubing+Competitor+(WCA+%C2%B7+~10s+Avg)" alt="Typing SVG" />
+
+<br />
 
 <a href="https://portfolio-abdalla-zaid.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-%238B5CF6.svg?style=for-the-badge&logo=About.me&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/abdalla-zaid-81926439b">
-  <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
 </a>
 <a href="mailto:abdallazeed3@gmail.com">
-  <img src="https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg">
-  <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=e2e8f0" alt="GitHub" />
 </a>
 <a href="https://www.worldcubeassociation.org/persons/2022ZEED01">
-  <img src="https://img.shields.io/badge/Speedcubing-WCA-%23EF4444.svg?style=for-the-badge&logo=speedcube&logoColor=white" />
+  <img src="https://img.shields.io/badge/WCA_Speedcubing-0f172a?style=for-the-badge&logo=speedcube&logoColor=34d399" alt="WCA Speedcubing" />
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `>_` About Me
 
 I'm a **Software Engineering student at the Technion**. My main strengths are **Linux** and systems languages — **C, C++, Python, C#, and Kotlin** — plus **JavaScript, HTML, CSS, and React** for frontend, with a strong background in Physics, Electronics, and embedded development on **ESP32**.
 
@@ -43,13 +44,13 @@ I'm a **Software Engineering student at the Technion**. My main strengths are **
 
 ---
 
-## 🎓 Education
+## `01` Education & Credentials
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <th>🏛️ Technion</th>
-    <th>🎓 Masar Program</th>
-    <th>🏫 High School</th>
+    <th width="33%">🏛️ Technion</th>
+    <th width="33%">🎓 Masar Program</th>
+    <th width="34%">🏫 High School</th>
   </tr>
   <tr>
     <td align="center"><b>B.Sc. Computer Science</b><br><i>Software Engineering</i><br><sub>Israel Institute of Technology · Current</sub></td>
@@ -58,33 +59,30 @@ I'm a **Software Engineering student at the Technion**. My main strengths are **
   </tr>
 </table>
 
-## 📜 Certifications
-
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <td align="center">
+    <td align="center" width="50%">
       🎓 <b>Bagrut (Israeli Matriculation) — STEM</b><br>
       <sub>Atid Al-Nahda High School · Math 5 · Physics, Electronics &amp; CS 10 units</sub>
     </td>
-    <td align="center">
+    <td align="center" width="50%">
       ✅ <b>Masar Program (PreTech) — Graduate</b><br>
       <sub>Edmond de Rothschild Foundation &amp; Ministry of Education · 2026</sub>
     </td>
   </tr>
-</table>
-
-## 🏆 Achievements
-
-<table align="center">
   <tr>
-    <td align="center">🧊 <b>WCA Speedcubing Competitor</b><br><sub>2x2 → 8x8 · One-Handed · Blindfolded · Skewb · Megaminx · Pyraminx</sub></td>
-    <td align="center">🎓 <b>Masar Program Graduate</b><br><sub>Shipped two frontend projects (Z-Fahm &amp; Tatawo3 65x)</sub></td>
+    <td align="center" width="50%">
+      🧊 <b>WCA Speedcubing Competitor</b><br>
+      <sub>2x2 → 8x8 · One-Handed · Blindfolded · Skewb · Megaminx · Pyraminx</sub>
+    </td>
+    <td align="center" width="50%">
+      🚀 <b>Masar Program Graduate</b><br>
+      <sub>Shipped two frontend projects (Z-Fahm &amp; Tatawo3 65x)</sub>
+    </td>
   </tr>
 </table>
 
-## 💡 Interests & Coursework
-
-<table align="center">
+<table align="center" width="100%">
   <tr>
     <td align="center" width="50%">🧠 <b>Interests</b><br><sub>Mathematics · Algorithmic thinking · Speedcubing · Linux &amp; open source · Embedded hardware</sub></td>
     <td align="center" width="50%">📚 <b>Coursework</b><br><sub>Discrete Math · Data Structures · Algorithms · Operating Systems · Computer Architecture · Linear Algebra · Physics · Electronics</sub></td>
@@ -93,186 +91,153 @@ I'm a **Software Engineering student at the Technion**. My main strengths are **
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## `02` Tech Stack & Linux Ecosystem
 
 <div align="center">
 
-### 💻 Languages
+#### `Languages`
 
-![C](https://img.shields.io/badge/C-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![C](https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=38bdf8)
+![C++](https://img.shields.io/badge/C%2B%2B-0f172a?style=flat-square&logo=cplusplus&logoColor=38bdf8)
+![C#](https://img.shields.io/badge/C%23-0f172a?style=flat-square&logo=csharp&logoColor=34d399)
+![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=38bdf8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=facc15)
+![Kotlin](https://img.shields.io/badge/Kotlin-0f172a?style=flat-square&logo=kotlin&logoColor=a78bfa)
 
-### 🌐 Frontend
+#### `Frontend`
 
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=fb923c)
+![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=38bdf8)
+![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=38bdf8)
+![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=e2e8f0)
+![Vite](https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=38bdf8)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0f172a?style=flat-square&logo=tailwind-css&logoColor=34d399)
 
-### ⚙️ Embedded & Systems
+#### `Embedded & Systems`
 
-![Arduino](https://img.shields.io/badge/Arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-%23F5822A.svg?style=for-the-badge&logo=platformio&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-%23E7352C.svg?style=for-the-badge&logo=espressif&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-%23000000.svg?style=for-the-badge&logo=json&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-0f172a?style=flat-square&logo=arduino&logoColor=34d399)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-0f172a?style=flat-square&logo=platformio&logoColor=fb923c)
+![ESP32](https://img.shields.io/badge/ESP32-0f172a?style=flat-square&logo=espressif&logoColor=f87171)
+![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=fb923c)
+![JSON](https://img.shields.io/badge/JSON-0f172a?style=flat-square&logo=json&logoColor=e2e8f0)
 
-### 🐧 Operating Systems
+#### `Operating Systems`
 
-![Windows](https://img.shields.io/badge/Windows-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-![Arch](https://img.shields.io/badge/Arch_Linux-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-%23294288.svg?style=for-the-badge&logo=fedora&logoColor=white)
-![Linux Mint](https://img.shields.io/badge/Linux_Mint-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=black)
-![Kali](https://img.shields.io/badge/Kali_Linux-%23557C94.svg?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Parrot OS](https://img.shields.io/badge/Parrot_OS-%232E8E57.svg?style=for-the-badge&logo=parrotsecurity&logoColor=white)
-![Pop!_OS](https://img.shields.io/badge/Pop!_OS-%2348B9C7.svg?style=for-the-badge&logo=popsicle&logoColor=white)
-![Zorin OS](https://img.shields.io/badge/Zorin_OS-%2315A6F0.svg?style=for-the-badge&logo=zorin&logoColor=white)
-![EndeavourOS](https://img.shields.io/badge/EndeavourOS-%237F52FF.svg?style=for-the-badge&logo=endeavouros&logoColor=white)
-![Gentoo](https://img.shields.io/badge/Gentoo-%235449A1.svg?style=for-the-badge&logo=gentoo&logoColor=white)
-![Manjaro](https://img.shields.io/badge/Manjaro-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=facc15)
+![Arch](https://img.shields.io/badge/Arch_Linux-0f172a?style=flat-square&logo=arch-linux&logoColor=38bdf8)
+![Debian](https://img.shields.io/badge/Debian-0f172a?style=flat-square&logo=debian&logoColor=f87171)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0f172a?style=flat-square&logo=ubuntu&logoColor=fb923c)
+![Fedora](https://img.shields.io/badge/Fedora-0f172a?style=flat-square&logo=fedora&logoColor=38bdf8)
+![Linux Mint](https://img.shields.io/badge/Linux_Mint-0f172a?style=flat-square&logo=linux-mint&logoColor=34d399)
+![Kali](https://img.shields.io/badge/Kali_Linux-0f172a?style=flat-square&logo=kalilinux&logoColor=38bdf8)
+![Parrot OS](https://img.shields.io/badge/Parrot_OS-0f172a?style=flat-square&logo=parrotsecurity&logoColor=34d399)
+![Pop!_OS](https://img.shields.io/badge/Pop!_OS-0f172a?style=flat-square&logo=popos&logoColor=38bdf8)
+![Zorin OS](https://img.shields.io/badge/Zorin_OS-0f172a?style=flat-square&logo=zorin&logoColor=38bdf8)
+![EndeavourOS](https://img.shields.io/badge/EndeavourOS-0f172a?style=flat-square&logo=endeavouros&logoColor=a78bfa)
+![Gentoo](https://img.shields.io/badge/Gentoo-0f172a?style=flat-square&logo=gentoo&logoColor=a78bfa)
+![Manjaro](https://img.shields.io/badge/Manjaro-0f172a?style=flat-square&logo=manjaro&logoColor=34d399)
+![Windows](https://img.shields.io/badge/Windows-0f172a?style=flat-square&logo=windows&logoColor=38bdf8)
+![macOS](https://img.shields.io/badge/macOS-0f172a?style=flat-square&logo=apple&logoColor=e2e8f0)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## `03` GitHub Telemetry
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=AbdullahZaid-ggg&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" width="49%" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AbdullahZaid-ggg&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" width="37%" />
+<img src="https://github-readme-stats.shion.dev/api?username=AbdullahZaid-ggg&show_icons=true&count_private=true&rank_icon=github&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=cbd5e1&border_color=1e293b&border_radius=10" alt="GitHub Stats" width="49%" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AbdullahZaid-ggg&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1&border_color=1e293b&border_radius=10" alt="Top Languages" width="37%" />
 
-<img src="https://streak-stats.demolab.com/?user=AbdullahZaid-ggg&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="49%" />
+<img src="https://streak-stats.demolab.com/?user=AbdullahZaid-ggg&background=0d1117&border=1e293b&ring=38bdf8&fire=34d399&currStreakLabel=38bdf8&sideLabels=94a3b8&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=64748b&border_radius=10" alt="GitHub Streak" width="49%" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## `04` Featured Projects
 
 <div align="center">
 
 <a href="https://github.com/AbdullahZaid-ggg/abdalla-preTech-graduate">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=abdalla-preTech-graduate&theme=tokyonight&hide_border=true" alt="Z-Fahm Quiz App" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=abdalla-preTech-graduate&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Z-Fahm Quiz App" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/MicroChat-ESP32">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=MicroChat-ESP32&theme=tokyonight&hide_border=true" alt="MicroChat ESP32" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=MicroChat-ESP32&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="MicroChat ESP32" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/Z-LIB">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z-LIB&theme=tokyonight&hide_border=true" alt="Z-LIB" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z-LIB&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Z-LIB" />
 </a>
-<a href="https://github.com/AbdullahZaid-ggg/Z-School_System">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z_School_System&theme=tokyonight&hide_border=true" alt="Z-School System" />
+<a href="https://github.com/AbdullahZaid-ggg/Z_School_System">
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z_School_System&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Z-School System" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/-Interactive-Terminal-Snake-Game-ESP32-C-">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=-Interactive-Terminal-Snake-Game-ESP32-C-&theme=tokyonight&hide_border=true" alt="Hardware Snake Game ESP32" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=-Interactive-Terminal-Snake-Game-ESP32-C-&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Hardware Snake Game ESP32" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/MasarEndProgram2526">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=MasarEndProgram2526&theme=tokyonight&hide_border=true" alt="Tatawo3 65x" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=MasarEndProgram2526&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Tatawo3 65x" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/Z_Tasks_Manager_CLI">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z_Tasks_Manager_CLI&theme=tokyonight&hide_border=true" alt="Z-Task Manager CLI" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Z_Tasks_Manager_CLI&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Z-Task Manager CLI" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/TeachingHowToSolveRubikCube">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=TeachingHowToSolveRubikCube&theme=tokyonight&hide_border=true" alt="Rubik's Cube Tutorial" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=TeachingHowToSolveRubikCube&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Rubik's Cube Tutorial" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/udrusMni7">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=udrusMni7&theme=tokyonight&hide_border=true" alt="UdruS Mni7" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=udrusMni7&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="UdruS Mni7" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/My-School-Graduation-Project">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=My-School-Graduation-Project&theme=tokyonight&hide_border=true" alt="Graduation Robot Car ESP32" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=My-School-Graduation-Project&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Graduation Robot Car ESP32" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/small_computer_abdalla_zaid">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=small_computer_abdalla_zaid&theme=tokyonight&hide_border=true" alt="ESP32 Mini Terminal OS" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=small_computer_abdalla_zaid&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="ESP32 Mini Terminal OS" />
 </a>
 <a href="https://github.com/AbdullahZaid-ggg/Abdullah-Z-Timer">
-  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Abdullah-Z-Timer&theme=tokyonight&hide_border=true" alt="Z-Timer Pro" />
+  <img src="https://github-readme-stats.shion.dev/api/pin?username=AbdullahZaid-ggg&repo=Abdullah-Z-Timer&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=94a3b8&border_color=1e293b&border_radius=10" alt="Z-Timer Pro" />
 </a>
 
 </div>
 
 <div align="center">
-  <sub>More projects are pinned on my profile — check them out! 🚀</sub>
+  <sub>More projects are pinned on my profile — check them out!</sub>
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## `05` Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdullahZaid-ggg&theme=tokyonight" alt="Contribution Profile" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdullahZaid-ggg&theme=github_dark" alt="Contribution Profile" width="95%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahZaid-ggg&theme=tokyonight&hide_border=true&custom_title=Contributions%20Over%20Time&bg_color=0d1117&color=7aa2f7&line=7dcfff&point=ff79c6&area=true&area_color=7dcfff" alt="Contribution Activity Graph" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahZaid-ggg&bg_color=0d1117&color=94a3b8&line=38bdf8&point=34d399&area=true&area_color=38bdf8&hide_border=true&custom_title=Contributions%20Over%20Time" alt="Contribution Activity Graph" width="95%" />
 
-<br>
+<br />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AbdullahZaid-ggg&theme=tokyonight&utcOffset=3" alt="Commit Time" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdullahZaid-ggg&theme=tokyonight" alt="Repos per Language" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdullahZaid-ggg&theme=tokyonight" alt="Commit Language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AbdullahZaid-ggg&theme=github_dark&utcOffset=3" alt="Commit Time" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdullahZaid-ggg&theme=github_dark" alt="Repos per Language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdullahZaid-ggg&theme=github_dark" alt="Commit Language" width="32%" />
 
 </div>
 
-<!-- Uncomment or use this block once the GitHub Action below is added to generate the contribution snake -->
-
-<!-- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahZaid-ggg/AbdullahZaid-ggg/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahZaid-ggg/AbdullahZaid-ggg/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/AbdullahZaid-ggg/AbdullahZaid-ggg/output/github-contribution-grid-snake-dark.svg" />
-</picture> -->
-
-<!--
-To enable the contribution snake, add this GitHub Action workflow (.github/workflows/snake.yml):
-
-name: Generate Snake
-on:
-  schedule: [{ cron: "0 0 * * *" }]
-  workflow_dispatch:
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v3
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: AbdullahZaid-ggg
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
--->
-
 ---
 
-## 🤝 Connect With Me
+## `06` Connect
 
 <div align="center">
 
 <a href="https://github.com/AbdullahZaid-ggg">
-  <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=e2e8f0" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/abdalla-zaid-81926439b">
-  <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
 </a>
 <a href="https://portfolio-abdalla-zaid.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-%238B5CF6.svg?style=for-the-badge&logo=About.me&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
 </a>
 <a href="mailto:abdallazeed3@gmail.com">
-  <img src="https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email" />
 </a>
 
 </div>
@@ -280,7 +245,5 @@ jobs:
 ---
 
 <div align="center">
-  <sub>⭐ &nbsp;If you like what you see, consider starring or contributing to any of my repos! &nbsp;⭐</sub>
-  <br />
-  <sub>© 2026 Abdallah Zaid · Built with 💙 in Kfar Qari, Israel</sub>
+  <sub>© 2026 Abdallah Zaid · Kfar Qari, Israel · Linux, Systems &amp; Speedcubing</sub>
 </div>
